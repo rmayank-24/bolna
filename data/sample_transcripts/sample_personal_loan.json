@@ -1,0 +1,80 @@
+{
+  "call_id": "call_sample_002",
+  "duration": 178,
+  "timestamp": "2025-11-08T11:15:00Z",
+  "language": "hi",
+  "conversation": [
+    {
+      "speaker": "agent",
+      "text": "नमस्ते! मैं अरुण हूं, ABC फाइनेंस से। क्या मैं प्रिया से बात कर रहा हूं?",
+      "timestamp": 0
+    },
+    {
+      "speaker": "user",
+      "text": "हां, बोलिए।",
+      "timestamp": 4
+    },
+    {
+      "speaker": "agent",
+      "text": "प्रिया जी, हमारे पास loan के कुछ attractive offers हैं। क्या आप interested हैं?",
+      "timestamp": 6
+    },
+    {
+      "speaker": "user",
+      "text": "हां, actually मुझे पैसों की जरूरत है कुछ personal expenses के लिए।",
+      "timestamp": 11
+    },
+    {
+      "speaker": "agent",
+      "text": "तो आपको personal loan चाहिए?",
+      "timestamp": 16
+    },
+    {
+      "speaker": "user",
+      "text": "हां जी, personal loan ही चाहिए।",
+      "timestamp": 19
+    },
+    {
+      "speaker": "agent",
+      "text": "बिल्कुल ठीक। आपकी महीने की income कितनी है?",
+      "timestamp": 22
+    },
+    {
+      "speaker": "user",
+      "text": "मैं महीने में करीब 45000 कमाती हूं।",
+      "timestamp": 27
+    },
+    {
+      "speaker": "agent",
+      "text": "अच्छा। और आप job करती हैं या खुद का business है?",
+      "timestamp": 31
+    },
+    {
+      "speaker": "user",
+      "text": "मेरा खुद का boutique है। मैं self-employed हूं।",
+      "timestamp": 36
+    },
+    {
+      "speaker": "agent",
+      "text": "बहुत बढ़िया। अब आपका address चाहिए, pincode के साथ।",
+      "timestamp": 41
+    },
+    {
+      "speaker": "user",
+      "text": "मैं मुंबई में रहती हूं। Andheri West, SV Road के पास, flat number 301, Green Heights building। Pincode 400058 है।",
+      "timestamp": 46
+    },
+    {
+      "speaker": "agent",
+      "text": "परफेक्ट। धन्यवाद प्रिया जी। हम जल्दी ही आपसे संपर्क करेंगे।",
+      "timestamp": 58
+    }
+  ],
+  "summary": {
+    "loan_type": "Personal Loan",
+    "monthly_income": 45000,
+    "income_source": "Self-employed",
+    "address": "Flat 301, Green Heights, SV Road, Andheri West, Mumbai, 400058"
+  }
+}
+

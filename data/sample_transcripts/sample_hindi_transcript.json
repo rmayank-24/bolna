@@ -1,0 +1,100 @@
+{
+  "call_id": "call_sample_001",
+  "duration": 195,
+  "timestamp": "2025-11-08T10:30:00Z",
+  "language": "hi",
+  "conversation": [
+    {
+      "speaker": "agent",
+      "text": "नमस्ते! मेरा नाम अरुण है और मैं ABC फाइनेंस से बोल रहा हूं। क्या मैं राज से बात कर रहा हूं?",
+      "timestamp": 0
+    },
+    {
+      "speaker": "user",
+      "text": "हां जी, मैं राज बोल रहा हूं।",
+      "timestamp": 5
+    },
+    {
+      "speaker": "agent",
+      "text": "बहुत अच्छा। राज जी, मैं आपको call इसलिए किया है क्योंकि हमारे पास आपके लिए loan के कुछ अच्छे offers हैं। क्या आप किसी loan में interested हैं?",
+      "timestamp": 8
+    },
+    {
+      "speaker": "user",
+      "text": "हां, मुझे थोड़ी financial help चाहिए।",
+      "timestamp": 15
+    },
+    {
+      "speaker": "agent",
+      "text": "अच्छा, बहुत बढ़िया। तो बताइए, आपको किस तरह का loan चाहिए? हमारे पास home loan, personal loan, और vehicle loan available है।",
+      "timestamp": 18
+    },
+    {
+      "speaker": "user",
+      "text": "मुझे घर खरीदना है, तो home loan चाहिए।",
+      "timestamp": 25
+    },
+    {
+      "speaker": "agent",
+      "text": "बहुत बढ़िया! तो आप home loan के लिए interested हैं। अब मुझे कुछ basic information चाहिए eligibility check करने के लिए। आपकी monthly income कितनी है?",
+      "timestamp": 29
+    },
+    {
+      "speaker": "user",
+      "text": "मेरी salary 75 हजार रुपये per month है।",
+      "timestamp": 38
+    },
+    {
+      "speaker": "agent",
+      "text": "ठीक है, 75,000 रुपये monthly। और आप salaried हैं या self-employed?",
+      "timestamp": 42
+    },
+    {
+      "speaker": "user",
+      "text": "मैं salaried हूं। एक IT company में काम करता हूं।",
+      "timestamp": 47
+    },
+    {
+      "speaker": "agent",
+      "text": "अच्छा, बहुत बढ़िया। अब कृपया अपना complete address बताएं, pincode के साथ।",
+      "timestamp": 52
+    },
+    {
+      "speaker": "user",
+      "text": "मैं बैंगलोर में रहता हूं। मेरा address है B-42, Koramangala 4th Block, Bangalore। Pincode है 560034।",
+      "timestamp": 58
+    },
+    {
+      "speaker": "agent",
+      "text": "परफेक्ट! तो confirm करता हूं - आप B-42, Koramangala 4th Block, Bangalore, 560034 पर रहते हैं। यह सही है ना?",
+      "timestamp": 68
+    },
+    {
+      "speaker": "user",
+      "text": "हां जी, बिल्कुल सही है।",
+      "timestamp": 74
+    },
+    {
+      "speaker": "agent",
+      "text": "बहुत बहुत धन्यवाद राज जी। मैंने आपकी सारी information note कर ली है। हम आपकी details verify करके 24 घंटे में आपको contact करेंगे और loan की further process बताएंगे।",
+      "timestamp": 77
+    },
+    {
+      "speaker": "user",
+      "text": "ठीक है, धन्यवाद।",
+      "timestamp": 88
+    },
+    {
+      "speaker": "agent",
+      "text": "आपका दिन शुभ हो। नमस्ते!",
+      "timestamp": 90
+    }
+  ],
+  "summary": {
+    "loan_type": "Home Loan",
+    "monthly_income": 75000,
+    "income_source": "Salaried",
+    "address": "B-42, Koramangala 4th Block, Bangalore, 560034"
+  }
+}
+

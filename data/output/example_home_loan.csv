@@ -1,0 +1,2 @@
+loan_type,monthly_income,source_of_income,address,confidence_score,timestamp,source_file
+Home Loan,75000,Salaried,"Pincode है, 560034",1.0,2025-11-08 20:03:30,sample_hindi_transcript.json

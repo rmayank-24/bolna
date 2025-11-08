@@ -1,0 +1,2 @@
+loan_type,monthly_income,source_of_income,address,confidence_score,timestamp,source_file
+Home Loan,50000,Salaried,"Saket area pincode, 110017",1.0,2025-11-08 22:05:59,my_recording_v3.json

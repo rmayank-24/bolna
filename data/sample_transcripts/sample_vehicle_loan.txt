@@ -1,0 +1,28 @@
+Agent: नमस्ते! मेरा नाम अरुण है और मैं ABC फाइनेंस से बोल रहा हूं। क्या मैं अमित जी से बात कर रहा हूं?
+
+Customer: हां, मैं अमित हूं।
+
+Agent: अमित जी, मैं आपको loan के बारे में बताना चाहता था। आप interested हैं?
+
+Customer: हां भाई, मुझे गाड़ी लेनी है।
+
+Agent: अच्छा! तो आपको vehicle loan चाहिए?
+
+Customer: हां, car loan चाहिए।
+
+Agent: बढ़िया। आपकी monthly income बता सकते हैं?
+
+Customer: मेरी salary 1.2 lakh per month है।
+
+Agent: और आप salaried हैं या business करते हैं?
+
+Customer: मैं job करता हूं। Salaried employee हूं।
+
+Agent: ठीक है। अब address बताइए पूरा, pincode के साथ।
+
+Customer: मैं दिल्ली में रहता हूं। Plot number 25, Sector 18, Rohini, New Delhi। Pincode है 110085।
+
+Agent: धन्यवाद अमित जी। हम आपसे 24 घंटे में संपर्क करेंगे।
+
+Customer: ठीक है, धन्यवाद।
+
